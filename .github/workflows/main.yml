@@ -24,4 +24,10 @@ jobs:
       - name: test
         run: echo "test is passed"
 
+      - name: upload file as atifact
+        uses: actions/upload-artifact@v4
+        with:
+         name: shared-data
+         path: ~/.npm
+
 
